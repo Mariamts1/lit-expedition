@@ -46,6 +46,8 @@
             position: sticky;
             top: 0;
             z-index: 100;
+            flex-wrap: wrap;
+            gap: 0.75rem;
         }
 
         .header-title {
@@ -58,8 +60,9 @@
 
         .header-controls {
             display: flex;
-            gap: 1rem;
+            gap: 0.75rem;
             align-items: center;
+            flex-wrap: wrap;
         }
 
         .score-pill {
@@ -88,6 +91,16 @@
         .btn-white:hover {
             background: #f1f5f9;
             transform: translateY(-1px);
+        }
+
+        .btn-glass {
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            border: 1px solid rgba(255, 255, 255, 0.35);
+        }
+
+        .btn-glass:hover {
+            background: rgba(255, 255, 255, 0.3);
         }
 
         .btn-primary {
@@ -160,7 +173,7 @@
 
         .hero-box p {
             color: var(--muted);
-            max-width: 650px;
+            max-width: 680px;
             margin: 0 auto 1.5rem;
         }
 
@@ -288,20 +301,22 @@
             transition: width 0.3s ease;
         }
 
+        .chapter-tag {
+            display: inline-block;
+            background: #eef2ff;
+            color: var(--primary);
+            font-size: 0.8rem;
+            font-weight: 700;
+            padding: 0.25rem 0.75rem;
+            border-radius: 9999px;
+            margin-bottom: 0.75rem;
+        }
+
         .question-text {
             font-size: 1.2rem;
             font-weight: 700;
             margin-bottom: 1.5rem;
             color: var(--text);
-        }
-
-        .quote-box {
-            background: #f8fafc;
-            border-left: 4px solid var(--primary);
-            padding: 1rem 1.5rem;
-            font-style: italic;
-            margin-bottom: 1.5rem;
-            border-radius: 0 0.5rem 0.5rem 0;
         }
 
         .options-list {
@@ -365,7 +380,6 @@
             justify-content: flex-end;
         }
 
-        /* Stage 2 Matching Styles */
         .matching-container {
             display: grid;
             grid-template-columns: 1fr 1fr;
@@ -385,17 +399,3 @@
         .match-item {
             padding: 1rem;
             background: #f8fafc;
-            border: 2px solid var(--border);
-            border-radius: 0.75rem;
-            cursor: pointer;
-            font-size: 0.95rem;
-            transition: all 0.2s;
-        }
-
-        .match-item.selected {
-            border-color: var(--primary);
-            background: #e0e7ff;
-            font-weight: 600;
-        }
-
-        .match-item.matched {
